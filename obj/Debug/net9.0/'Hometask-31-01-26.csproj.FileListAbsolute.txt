@@ -1,0 +1,14 @@
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\bin\Debug\net9.0\'Hometask-31-01-26.exe
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\bin\Debug\net9.0\'Hometask-31-01-26.deps.json
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\bin\Debug\net9.0\'Hometask-31-01-26.runtimeconfig.json
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\bin\Debug\net9.0\'Hometask-31-01-26.dll
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\bin\Debug\net9.0\'Hometask-31-01-26.pdb
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\'Hometask-31-01-26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\'Hometask-31-01-26.AssemblyInfoInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\'Hometask-31-01-26.AssemblyInfo.cs
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\'Hometask-31-01-26.csproj.CoreCompileInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\'Hometask-31-01-26.dll
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\refint\'Hometask-31-01-26.dll
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\'Hometask-31-01-26.pdb
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\'Hometask-31-01-26.genruntimeconfig.cache
+C:\Users\j7\OneDrive\Desktop\C#\'Hometask-31-01-26\obj\Debug\net9.0\ref\'Hometask-31-01-26.dll
